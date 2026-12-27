@@ -1,9 +1,9 @@
 const entries = [
   { key: 'name', value: 'Customer Data Analysis' },
   { key: 'language', value: 'Python' },
-  { key: 'focus', value: 'Customer retention patterns and trends' },
-  { key: 'goal', value: 'Identify key drivers of churn and loyalty' },
-  { key: 'author', value: 'Computer Science Student, Middlesex University' },
+  { key: 'focus', value: 'Retention patterns & trends' },
+  { key: 'goal', value: 'Drivers of churn & loyalty' },
+  { key: 'author', value: 'CS Student, Middlesex University' },
   { key: 'source', value: 'github.com/my-profile' },
 ]
 
@@ -14,7 +14,7 @@ export function ProjectSnippet() {
         <span className="font-mono text-xs text-primary-foreground/70">project.py</span>
         <span className="font-mono text-xs text-accent">Python</span>
       </div>
-      <pre className="overflow-x-auto p-5 font-mono text-sm leading-relaxed">
+      <pre className="overflow-x-auto p-4 font-mono text-xs leading-relaxed sm:p-5 sm:text-sm">
         <code>
           <span className="text-accent">project</span>
           {' = {\n'}
